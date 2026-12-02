@@ -1,0 +1,57 @@
+{
+  "captured_date": "2026-12-02",
+  "device": {
+    "model_reported_by_android": "BRAVIA 4K GB ATV3",
+    "android_version": "9",
+    "api_level": 28,
+    "firmware_incremental": "672201"
+  },
+  "launcher": {
+    "package": "com.gathin.tvhome",
+    "version": "0.6.3",
+    "home_activity": "com.gathin.tvhome/.MainActivity"
+  },
+  "theme": {
+    "path": "my-tv/theme",
+    "source": "themes/christmas"
+  },
+  "disabled_packages_user_0": [
+    "android.autoinstalls.config.sony.bravia",
+    "com.android.printspooler",
+    "com.google.android.feedback",
+    "com.google.android.marvin.talkback",
+    "com.google.android.play.games",
+    "com.google.android.tv.bugreportsender",
+    "com.google.android.tvlauncher",
+    "com.google.android.tvrecommendations",
+    "com.google.android.videos",
+    "com.qterics.da.product",
+    "com.sony.dtv.b2b.hotelmode",
+    "com.sony.dtv.b2b.rs232csupport",
+    "com.sony.dtv.b2b.vendorprotocol",
+    "com.sony.dtv.bivlinfo",
+    "com.sony.dtv.customersupport",
+    "com.sony.dtv.da.service",
+    "com.sony.dtv.demomode",
+    "com.sony.dtv.demosupport",
+    "com.sony.dtv.discovery",
+    "com.sony.dtv.imanual",
+    "com.sony.dtv.multiscreendemo",
+    "com.sony.dtv.promos",
+    "com.sony.dtv.smarthelp",
+    "com.sony.dtv.smarthomesettings",
+    "com.sony.dtv.sonybugreportsys",
+    "com.sony.dtv.sonyloglevelsettingsys",
+    "com.sony.dtv.sonyloglevelsettingvnd",
+    "com.sony.dtv.sonyselect",
+    "com.sony.dtv.sonyselect.overlay",
+    "com.sony.dtv.tvlaunchercustomizer",
+    "com.sony.dtv.youview",
+    "tv.samba.ssm"
+  ],
+  "animation_scales": {
+    "animator_duration_scale": "null",
+    "transition_animation_scale": "1.0",
+    "window_animation_scale": "1.0"
+  }
+}
